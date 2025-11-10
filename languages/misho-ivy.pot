@@ -1,0 +1,402 @@
+# Copyright (C) 2020 Misho: Ivy
+# This file is distributed under the same license as the Misho: Ivy package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Misho: Ivy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: Misho Studio\n"
+"Report-Msgid-Bugs-To: Misho: Ivy\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. translators: 1: title.
+#: ../misho-ivy/comments.php:38
+msgid "One thought on &ldquo;%1$s&rdquo;"
+msgstr ""
+
+#. translators: 1: comment count number, 2: title.
+#: ../misho-ivy/comments.php:44
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../misho-ivy/comments.php:60
+msgid "Comments are closed."
+msgstr ""
+
+#: ../misho-ivy/header.php:36
+msgid "Skip to content"
+msgstr ""
+
+#: ../misho-ivy/inc/Accessibility/Component.php:69
+msgid "Expand child menu"
+msgstr ""
+
+#: ../misho-ivy/inc/Accessibility/Component.php:70
+msgid "Collapse child menu"
+msgstr ""
+
+#. translators: 1: required WP version number, 2: required PHP version number, 3: available WP version number, 4: available PHP version number
+#: ../misho-ivy/inc/back-compat.php:25
+msgid "Misho: Ivy requires at least WordPress version %1$s and PHP version %2$s. You are running versions %3$s and %3$s respectively. Please update and try again."
+msgstr ""
+
+#. translators: 1: required WP version number, 2: available WP version number
+#: ../misho-ivy/inc/back-compat.php:30
+msgid "Misho: Ivy requires at least WordPress version %1$s. You are running version %2$s. Please update and try again."
+msgstr ""
+
+#. translators: 1: required PHP version number, 2: available PHP version number
+#: ../misho-ivy/inc/back-compat.php:35
+msgid "Misho: Ivy requires at least PHP version %1$s. You are running version %2$s. Please update and try again."
+msgstr ""
+
+#: ../misho-ivy/inc/Comments/Component.php:132
+msgid "New comment(s)"
+msgstr ""
+
+#: ../misho-ivy/inc/Customizer/Component.php:84
+msgid "Theme Options"
+msgstr ""
+
+#: ../misho-ivy/inc/Customizer/Component.php:97
+msgid "Color Theme Primary"
+msgstr ""
+
+#: ../misho-ivy/inc/Customizer/Component.php:108
+msgid "Color Theme Secondary"
+msgstr ""
+
+#: ../misho-ivy/inc/Customizer/Component.php:119
+msgid "Color Theme Secondary Gradient"
+msgstr ""
+
+#: ../misho-ivy/inc/Customizer/Component.php:130
+msgid "Color Theme Grey"
+msgstr ""
+
+#: ../misho-ivy/inc/Customizer/Component.php:141
+msgid "Color Theme White"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:65, ../misho-ivy/inc/Nav_Menus/Component.php:68
+msgid "Primary"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:70
+msgid "Secondary"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:75
+msgid "Red"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:80
+msgid "Green"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:85
+msgid "Blue"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:90
+msgid "Yellow"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:95
+msgid "Black"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:100
+msgid "Grey"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:105
+msgid "White"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:110
+msgid "Dusty daylight"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:115
+msgid "Dusty sun"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:132
+msgid "Small"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:133
+msgid "S"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:138
+msgid "Medium"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:139
+msgid "M"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:144
+msgid "Large"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:145
+msgid "L"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:150
+msgid "Larger"
+msgstr ""
+
+#: ../misho-ivy/inc/Editor/Component.php:151
+msgid "XL"
+msgstr ""
+
+#: ../misho-ivy/inc/Lazyload/Component.php:89
+msgid "Lazy-load on (default)"
+msgstr ""
+
+#: ../misho-ivy/inc/Lazyload/Component.php:90
+msgid "Lazy-load off"
+msgstr ""
+
+#: ../misho-ivy/inc/Lazyload/Component.php:111
+msgid "Lazy-load images"
+msgstr ""
+
+#: ../misho-ivy/inc/Lazyload/Component.php:114
+msgid "Lazy-loading images means images are loaded only when they are in view. Improves performance, but can result in content jumping around on slower connections."
+msgstr ""
+
+#: ../misho-ivy/inc/Sidebars/Component.php:69
+msgid "Sidebar"
+msgstr ""
+
+#: ../misho-ivy/inc/Sidebars/Component.php:71
+msgid "Add widgets here."
+msgstr ""
+
+#. translators: %s: stylesheet handle
+#: ../misho-ivy/inc/Styles/Component.php:278
+msgid "Invalid theme stylesheet handle: %s"
+msgstr ""
+
+#. translators: 1: classname/type of the variable, 2: interface name
+#: ../misho-ivy/inc/Template_Tags.php:54
+msgid "The theme templating component %1$s does not implement the %2$s interface."
+msgstr ""
+
+#. translators: %s: template tag name
+#: ../misho-ivy/inc/Template_Tags.php:81
+msgid "The template tag %s does not exist."
+msgstr ""
+
+#. translators: 1: template tag method name, 2: component class name
+#: ../misho-ivy/inc/Template_Tags.php:110
+msgid "The template tag method %1$s registered by theme component %2$s must either be a callable or an array."
+msgstr ""
+
+#. translators: 1: template tag method name, 2: component class name
+#: ../misho-ivy/inc/Template_Tags.php:121
+msgid "The template tag method %1$s registered by theme component %2$s conflicts with an already registered template tag of the same name."
+msgstr ""
+
+#. translators: 1: classname/type of the variable, 2: interface name
+#: ../misho-ivy/inc/Theme.php:57
+msgid "The theme component %1$s does not implement the %2$s interface."
+msgstr ""
+
+#. translators: %s: slug
+#: ../misho-ivy/inc/Theme.php:120
+msgid "No theme component with the slug %s exists."
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/entry-attachment.php:33, ../misho-ivy/template-parts/content/entry.php:32
+msgid "Previous:"
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/entry-attachment.php:43, ../misho-ivy/template-parts/content/entry.php:33
+msgid "Next:"
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/entry-attachment.php:49
+msgid "Post navigation"
+msgstr ""
+
+#. translators: %s: post title
+#: ../misho-ivy/template-parts/content/entry_actions.php:21
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#. translators: %s: post title
+#: ../misho-ivy/template-parts/content/entry_actions.php:40
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: ../misho-ivy/template-parts/content/entry_content.php:18
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/entry_content.php:31
+msgid "Pages:"
+msgstr ""
+
+#. translators: %s: post date
+#: ../misho-ivy/template-parts/content/entry_meta.php:63
+msgctxt "post date"
+msgid "Posted on %s"
+msgstr ""
+
+#. translators: %s: post author
+#: ../misho-ivy/template-parts/content/entry_meta.php:76
+msgctxt "post author"
+msgid "By %s"
+msgstr ""
+
+#. translators: %s: post author
+#: ../misho-ivy/template-parts/content/entry_meta.php:79
+msgctxt "post author"
+msgid "by %s"
+msgstr ""
+
+#. translators: %s: post parent title
+#: ../misho-ivy/template-parts/content/entry_meta.php:95
+msgctxt "post parent"
+msgid "In %s"
+msgstr ""
+
+#. translators: %s: post parent title
+#: ../misho-ivy/template-parts/content/entry_meta.php:98
+msgctxt "post parent"
+msgid "in %s"
+msgstr ""
+
+#. translators: separator between taxonomy terms
+#: ../misho-ivy/template-parts/content/entry_taxonomies.php:24
+msgctxt "list item separator"
+msgid ", "
+msgstr ""
+
+#. translators: %s: list of taxonomy terms
+#: ../misho-ivy/template-parts/content/entry_taxonomies.php:31
+msgid "Posted in %s"
+msgstr ""
+
+#. translators: %s: list of taxonomy terms
+#: ../misho-ivy/template-parts/content/entry_taxonomies.php:37
+msgid "Tagged %s"
+msgstr ""
+
+#. translators: %s: taxonomy name
+#: ../misho-ivy/template-parts/content/entry_taxonomies.php:44
+msgid "%s:"
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/error-404.php:16
+msgid "It looks like nothing was found at this location. Maybe try one of the links below or a search?"
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/error-404.php:27
+msgid "Most Used Categories"
+msgstr ""
+
+#. translators: %1$s: smiley
+#: ../misho-ivy/template-parts/content/error-404.php:45
+msgid "Try looking in the monthly archives. %1$s"
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/error-500.php:14
+msgid "Oops! Something went wrong."
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/error-offline.php:14
+msgid "Oops! It looks like you&#8217;re offline."
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: ../misho-ivy/template-parts/content/error.php:23
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/error.php:38
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/error.php:44
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/page_header.php:14
+msgid "Oops! That page can&rsquo;t be found."
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/page_header.php:22
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: %s: search query
+#: ../misho-ivy/template-parts/content/page_header.php:41
+msgid "Search Results for: %s"
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/pagination.php:13
+msgctxt "previous set of search results"
+msgid "Previous"
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/pagination.php:14
+msgctxt "next set of search results"
+msgid "Next"
+msgstr ""
+
+#: ../misho-ivy/template-parts/content/pagination.php:15
+msgid "Page navigation"
+msgstr ""
+
+#: ../misho-ivy/template-parts/footer/info.php:13
+msgid "Powered by "
+msgstr ""
+
+#: ../misho-ivy/template-parts/footer/info.php:14
+msgid "https://wordpress.org/"
+msgstr ""
+
+#: ../misho-ivy/template-parts/footer/info.php:15
+msgid "WordPress"
+msgstr ""
+
+#: ../misho-ivy/template-parts/footer/info.php:17
+msgid "Theme "
+msgstr ""
+
+#: ../misho-ivy/template-parts/footer/info.php:21
+msgid "https://themes.misho.studio/preview/ivy-wordpress-theme/"
+msgstr ""
+
+#: ../misho-ivy/template-parts/footer/info.php:23
+msgid " by "
+msgstr ""
+
+#: ../misho-ivy/template-parts/footer/info.php:24
+msgid "https://themes.misho.studio/"
+msgstr ""
+
+#: ../misho-ivy/template-parts/header/navigation.php:16
+msgid "Main menu"
+msgstr ""
+
+#: ../misho-ivy/template-parts/header/navigation.php:39
+msgid "Open menu"
+msgstr ""
